@@ -1,0 +1,17 @@
+# 문서 원본, 모델 파일 (data-policy.md)
+data/raw/
+models/
+*.gguf
+*.safetensors
+*.pdf
+
+# 로컬 실행 산출물
+.env
+__pycache__/
+.venv/
+node_modules/
+qdrant_storage/
+logs/
+
+# 브라우저 도구 산출물
+.playwright-mcp/
