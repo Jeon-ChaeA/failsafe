@@ -1,6 +1,8 @@
 # 문서 원본, 모델 파일 (data-policy.md)
 data/raw/
-models/
+models/*
+!models/registry.json
+!models/README.md
 *.gguf
 *.safetensors
 *.pdf

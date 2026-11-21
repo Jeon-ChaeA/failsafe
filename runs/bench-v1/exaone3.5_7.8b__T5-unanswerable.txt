@@ -1,0 +1,13 @@
+# model: exaone3.5:7.8b (한국)
+# task: T5-unanswerable / 답없음 / src P2(RG 1.174)
+# ttft=0.29s tok/s=53.7 eval=7 wall=0.42s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+아래 단락만 근거로 한국어로 답하라. 이 지침이 정한 텐던(tendon) 검사 주기는 몇 년인가? 단락에 없으면 '판단할 수 없음'이라고 하라.
+
+단락:
+This regulatory guide (RG) describes an approach that is acceptable to the staff of the U.S. Nuclear Regulatory Commission (NRC) for developing risk-informed applications for a licensing basis change that considers engineering issues and applies risk insights. It provides general guidance concerning analysis of the risk associated with proposed changes to a plant's licensing basis.
+
+--- answer ---
+판단할 수 없음

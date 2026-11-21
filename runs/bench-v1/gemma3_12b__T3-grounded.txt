@@ -1,0 +1,13 @@
+# model: gemma3:12b (미국)
+# task: T3-grounded / 근거질문 / src P3(RG 1.90)
+# ttft=0.509s tok/s=30.3 eval=61 wall=2.53s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+아래 단락만 근거로 한국어로 답하라. Class CC와 Class MC 격납구조물의 가동중검사(ISI) 요건은 어느 규정에 규정되어 있는가? 단락에 없으면 '판단할 수 없음'이라고 하라.
+
+단락:
+Regulatory requirements for the inservice inspection (ISI) of Class CC and Class MC containment structures are provided in 10 CFR 50.55a, Codes and Standards. Paragraph (g)(4), Inservice Inspection Requirements, applies to these structures.
+
+--- answer ---
+Class CC와 Class MC 격납구조물의 가동중검사(ISI) 요건은 10 CFR 50.55a, Codes and Standards에 규정되어 있습니다. 구체적으로 (g)(4)항, Inservice Inspection Requirements에 적용됩니다.

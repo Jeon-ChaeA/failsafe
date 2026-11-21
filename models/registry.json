@@ -1,0 +1,54 @@
+[
+  {
+    "tag": "qwen3:14b",
+    "name": "Qwen3 14B",
+    "origin": {
+      "country": "중국",
+      "company": "Alibaba"
+    },
+    "params": "14.8B",
+    "quantization": "Q4_K_M",
+    "license": "Apache-2.0",
+    "license_url": "https://ollama.com/library/qwen3:14b/blobs",
+    "source": "Ollama registry (ollama.com/library)",
+    "file_size_bytes": null,
+    "file_size_gib": null,
+    "sha256": null,
+    "retrieved": null,
+    "note": "Ollama에 아직 받지 않았다. ollama pull 후 다시 실행한다."
+  },
+  {
+    "tag": "gemma3:12b",
+    "name": "Gemma 3 12B",
+    "origin": {
+      "country": "미국",
+      "company": "Google"
+    },
+    "params": "11.8B",
+    "quantization": "Q4_K_M",
+    "license": "Gemma Terms of Use",
+    "license_url": "https://gemma.ai/resources/terms/",
+    "source": "Ollama registry (ollama.com/library)",
+    "file_size_bytes": 8164040874,
+    "file_size_gib": 7.6,
+    "sha256": "sha256:13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1",
+    "retrieved": "2026-11-21"
+  },
+  {
+    "tag": "exaone3.5:7.8b",
+    "name": "EXAONE 3.5 7.8B",
+    "origin": {
+      "country": "한국",
+      "company": "LG AI Research"
+    },
+    "params": "7.82B",
+    "quantization": "Q4_K_M",
+    "license": "EXAONE AI Model License Agreement 1.1 - NC",
+    "license_url": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/main/LICENSE",
+    "source": "Ollama registry (ollama.com/library)",
+    "file_size_bytes": 4770665296,
+    "file_size_gib": 4.44,
+    "sha256": "sha256:fffbdeec0c334b27ebb42cbdd75a3e869cf9a3efc45abd7b3e6d739343089038",
+    "retrieved": "2026-11-21"
+  }
+]

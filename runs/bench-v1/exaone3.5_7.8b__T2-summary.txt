@@ -1,0 +1,13 @@
+# model: exaone3.5:7.8b (한국)
+# task: T2-summary / 요약 / src P2(RG 1.174)
+# ttft=0.233s tok/s=47.8 eval=70 wall=1.7s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+다음 영어 단락을 한국어로 2~3문장으로 요약하라. 단락에 있는 내용만 쓴다.
+
+단락:
+This regulatory guide (RG) describes an approach that is acceptable to the staff of the U.S. Nuclear Regulatory Commission (NRC) for developing risk-informed applications for a licensing basis change that considers engineering issues and applies risk insights. It provides general guidance concerning analysis of the risk associated with proposed changes to a plant's licensing basis.
+
+--- answer ---
+이 규제 지침은 미국 원자력 규제 위원회(NRC) 직원들이 수용 가능한 방법론을 통해 발전소의 허가 기준 변경에 따른 위험 분석을 수행하고, 공학적 문제와 위험 인사이트를 통합하는 방법을 설명합니다. 이 지침은 허가 기준 변경 제안에 따른 위험 평가에 대한 일반적인 안내를 제공합니다.

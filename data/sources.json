@@ -11,7 +11,9 @@
     "license": "미국 정부 저작물, 저작권 없음. 출처 표시 요청. 제3자 저작물은 제외",
     "license_url": "https://www.nrc.gov/site-help/disclaimer.html",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": true,
+    "sha256": "3834f875b4bfd7c3fca51d737485aecf352d5e7cd1b40b786560c933f93ed721"
   },
   {
     "id": "nrc-rg-1.200-r3",
@@ -25,7 +27,9 @@
     "license": "미국 정부 저작물, 저작권 없음. 출처 표시 요청. 제3자 저작물은 제외",
     "license_url": "https://www.nrc.gov/site-help/disclaimer.html",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": true,
+    "sha256": "ba8be8c19a298e7eef35b96124ebbcba26dc106d2af13da6c713bebf0d133af9"
   },
   {
     "id": "nrc-nureg-1855-r1",
@@ -39,7 +43,9 @@
     "license": "미국 정부 저작물, 저작권 없음. 출처 표시 요청. 제3자 저작물은 제외",
     "license_url": "https://www.nrc.gov/site-help/disclaimer.html",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": true,
+    "sha256": "779fc28d929a8381d569fac228f822349b5450af57db72948f99f0ca088b6094"
   },
   {
     "id": "nrc-rg-1.28-r6",
@@ -53,7 +59,9 @@
     "license": "미국 정부 저작물, 저작권 없음. 출처 표시 요청. 제3자 저작물은 제외",
     "license_url": "https://www.nrc.gov/site-help/disclaimer.html",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": true,
+    "sha256": "38a2f6cd608ed5127f62b645ac8276973cbde2bd3ec7c99ae292c1df319723b8"
   },
   {
     "id": "nrc-rg-1.90-r2",
@@ -67,7 +75,9 @@
     "license": "미국 정부 저작물, 저작권 없음. 출처 표시 요청. 제3자 저작물은 제외",
     "license_url": "https://www.nrc.gov/site-help/disclaimer.html",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": true,
+    "sha256": "8530cf13522b8f196f6e393288a94e708fb1d34933b38f5ec16bbcb3e0c1aff5"
   },
   {
     "id": "kr-nssc-rule-37",
@@ -81,7 +91,9 @@
     "license": "저작권법 제7조 제1호(규칙), 보호받지 못하는 저작물. 국가법령정보센터 정책상 영리 목적 포함 자유이용",
     "license_url": "https://www.law.go.kr/LSW/legalCopyright.do?menuId=803&subMenuId=79",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": false,
+    "sha256": "ef66c4461a4603340a34ad752170eb13f7aba6c4870b4e58083af23f12a9a8b9"
   },
   {
     "id": "kr-nssc-notice-2026-14",
@@ -95,6 +107,8 @@
     "license": "저작권법 제7조 제2호(고시), 보호받지 못하는 저작물. 국가법령정보센터 정책상 영리 목적 포함 자유이용",
     "license_url": "https://www.law.go.kr/LSW/legalCopyright.do?menuId=803&subMenuId=79",
     "checked": "2026-11-21",
-    "retrieved": null
+    "retrieved": "2026-11-21",
+    "is_text": false,
+    "sha256": "51d983565b8a8609af319e9b3991a6f596d3fbb1f74d4f18f0951ebdee45b757"
   }
 ]

@@ -16,10 +16,10 @@
 
 ## 2주차: 로컬 스택 세팅과 측정 (11/30 ~ 12/6)
 
-- [ ] 로컬 스택 세팅(Ollama, 임베딩, 벡터DB)
-- [ ] 모델 등록부 → `models/registry.json` (이름·크기·원산지·라이선스·받은 곳·파일 해시)
-- [ ] 문서 받기(배포 조건 확인, 텍스트형 여부)
-- [ ] 모델 3개(Qwen3 14B·Gemma 3 12B·EXAONE 3.5 7.8B) 측정 → `research/models.md`
+- [ ] 로컬 스택 세팅(Ollama, 임베딩, 벡터DB) — Ollama와 모델 2개 준비. 임베딩(bge-m3)·벡터DB(Qdrant) 남음
+- [x] 모델 등록부 → [models/registry.json](../models/registry.json) ([register_models.py](../scripts/register_models.py), [models/README.md](../models/README.md)). qwen3:14b 미설치로 해시 null
+- [x] 문서 받기 → [get_docs.py](../scripts/get_docs.py), [data/sources.json](../data/sources.json). NRC 5건 텍스트층 확인, law.go.kr 2건은 JS 셸이라 브라우저 필요. 상호 인용·Appendix B 인용은 [sources.md](../research/sources.md)에서 확인
+- [ ] 모델 3개(Qwen3 14B·Gemma 3 12B·EXAONE 3.5 7.8B) 측정 → [research/models.md](../research/models.md), [runs/bench-v1/](../runs/bench-v1/) ([bench_models.py](../scripts/bench_models.py)). 2/3 완료(Gemma·EXAONE), qwen3:14b 미설치로 남음
 
 ## 3주차: 시험 업무 최소 구현 (12/7 ~ 12/13)
 
