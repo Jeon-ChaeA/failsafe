@@ -1,0 +1,13 @@
+# model: gemma3:12b (미국)
+# task: T7-crosslingual / 한영교차 / src P1(RG 1.90, 영어)
+# ttft=0.564s tok/s=30.7 eval=32 wall=1.61s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+아래 영어 단락만 근거로 **한국어로** 답하라. 원자로 격납건물의 시험 및 검사에 대한 설계 요건은 무엇에 기술되어 있는가? 단락에 없으면 '판단할 수 없음'이라고 하라.
+
+단락:
+This regulatory guide describes methods that the U.S. Nuclear Regulatory Commission (NRC) considers acceptable for use in developing an appropriate inservice inspection (ISI) program for prestressed concrete containment structures with grouted tendons. The design requirements for the testing and inspection of reactor containments are described in the General Design Criteria.
+
+--- answer ---
+원자로 격납건물의 시험 및 검사에 대한 설계 요건은 **일반 설계 기준(General Design Criteria)**에 기술되어 있습니다.

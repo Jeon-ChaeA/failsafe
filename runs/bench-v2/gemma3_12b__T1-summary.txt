@@ -1,0 +1,13 @@
+# model: gemma3:12b (미국)
+# task: T1-summary / 요약 / src P1(RG 1.90)
+# ttft=0.507s tok/s=30.3 eval=56 wall=2.37s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+다음 영어 단락을 한국어로 2~3문장으로 요약하라. 단락에 있는 내용만 쓴다.
+
+단락:
+This regulatory guide describes methods that the U.S. Nuclear Regulatory Commission (NRC) considers acceptable for use in developing an appropriate inservice inspection (ISI) program for prestressed concrete containment structures with grouted tendons. The design requirements for the testing and inspection of reactor containments are described in the General Design Criteria.
+
+--- answer ---
+이 규제 지침은 NRC가 프리스트레스트 콘크리트 containment 구조물의 적절한 ISI 프로그램을 개발하는 데 사용할 수 있는 방법을 설명합니다. 원자로 containment의 시험 및 검사 설계 요구 사항은 일반 설계 기준에 명시되어 있습니다.

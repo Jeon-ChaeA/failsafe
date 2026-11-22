@@ -11,11 +11,10 @@
     "license": "Apache-2.0",
     "license_url": "https://ollama.com/library/qwen3:14b/blobs",
     "source": "Ollama registry (ollama.com/library)",
-    "file_size_bytes": null,
-    "file_size_gib": null,
-    "sha256": null,
-    "retrieved": null,
-    "note": "Ollama에 아직 받지 않았다. ollama pull 후 다시 실행한다."
+    "file_size_bytes": 9276198936,
+    "file_size_gib": 8.64,
+    "sha256": "sha256:a8cc1361f3145dc01f6d77c6c82c9116b9ffe3c97b34716fe20418455876c40e",
+    "retrieved": "2026-11-21"
   },
   {
     "tag": "gemma3:12b",

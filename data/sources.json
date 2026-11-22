@@ -92,8 +92,8 @@
     "license_url": "https://www.law.go.kr/LSW/legalCopyright.do?menuId=803&subMenuId=79",
     "checked": "2026-11-21",
     "retrieved": "2026-11-21",
-    "is_text": false,
-    "sha256": "ef66c4461a4603340a34ad752170eb13f7aba6c4870b4e58083af23f12a9a8b9"
+    "is_text": true,
+    "sha256": "5d6387f987f459484def7cd1df66cda3c16a30d5b82b28ab1d55690eeec2c92e"
   },
   {
     "id": "kr-nssc-notice-2026-14",
@@ -108,7 +108,7 @@
     "license_url": "https://www.law.go.kr/LSW/legalCopyright.do?menuId=803&subMenuId=79",
     "checked": "2026-11-21",
     "retrieved": "2026-11-21",
-    "is_text": false,
-    "sha256": "51d983565b8a8609af319e9b3991a6f596d3fbb1f74d4f18f0951ebdee45b757"
+    "is_text": true,
+    "sha256": "24b06c14729361d4503caf2a7cd5f2c8f581911708c94f7d301bb13dec88c345"
   }
 ]

@@ -1,0 +1,13 @@
+# model: gemma3:12b (미국)
+# task: T4-grounded / 근거질문 / src P1(RG 1.90)
+# ttft=0.514s tok/s=30.1 eval=61 wall=2.55s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+아래 단락만 근거로 한국어로 답하라. 이 지침이 가동중검사 프로그램을 다루는 격납구조물의 종류는 무엇인가? 단락에 없으면 '판단할 수 없음'이라고 하라.
+
+단락:
+This regulatory guide describes methods that the U.S. Nuclear Regulatory Commission (NRC) considers acceptable for use in developing an appropriate inservice inspection (ISI) program for prestressed concrete containment structures with grouted tendons. The design requirements for the testing and inspection of reactor containments are described in the General Design Criteria.
+
+--- answer ---
+이 단락에 따르면, 가동중검사 프로그램을 다루는 격납구조물은 프리스트레스트 콘크리트 격납구조물(prestressed concrete containment structures)이며, 그 안에 그라우팅된 텐던(grouted tendons)이 있습니다.

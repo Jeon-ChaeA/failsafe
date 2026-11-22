@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """로컬 모델 측정. http://localhost:11434만 쓴다(외부 API 금지, D-005).
 
-과제 5개(영어 단락 3개 기반):
+과제 7개:
 - 영어 단락 한국어 요약 2개
-- 단락 근거 한국어 질문 답 2개
+- 단락 근거 한국어 질문 답 2개(영어 단락)
 - 단락에 답이 없는 질문 1개("판단할 수 없음"이라고 하는지)
-
-한국어 단락 과제는 제외했다: 받은 한국 문서(law.go.kr 2건)가 JS 셸이라 본문 텍스트를
-못 받았다. 한국어 생성은 요약 2개로 측정한다. 한국어 원문 독해는 한국 문서 수신 후(3주차).
+- 한국어 단락 근거 질문 1개(가동중 검사 고시 한국어 단락)
+- 한영 교차 1개(한국어로 묻고 RG 1.90 영어 단락에서 답)
 
 기록: 첫 토큰까지 시간, 초당 토큰, 메모리(ollama ps), 답 원문.
-답 품질 판정은 하지 않는다(사람이 runs/bench-v1/를 읽고 판정).
+답 품질 판정은 하지 않는다(사람이 runs/bench-v2/를 읽고 판정).
 
-단락은 NRC 공개 기술문서(미국 정부 저작물, 저작권 없음) 발췌를 PDF 추출 후 자간만 정제했다.
+영어 단락은 NRC 공개 기술문서(미국 정부 저작물, 저작권 없음),
+한국어 단락은 원자력안전위원회고시(저작권법 제7조, 보호받지 못하는 저작물) 발췌다.
 
 씀: python3 scripts/bench_models.py
 """
@@ -24,7 +24,7 @@ from pathlib import Path
 
 HOST = "http://localhost:11434"
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "runs/bench-v1"
+OUT = ROOT / "runs/bench-v2"
 MODELS = ["qwen3:14b", "gemma3:12b", "exaone3.5:7.8b"]  # 미설치는 건너뛴다
 ORIGIN = {"qwen3:14b": "중국", "gemma3:12b": "미국", "exaone3.5:7.8b": "한국"}
 
@@ -43,6 +43,11 @@ P3 = ("Regulatory requirements for the inservice inspection (ISI) of Class CC an
       "MC containment structures are provided in 10 CFR 50.55a, Codes and Standards. "
       "Paragraph (g)(4), Inservice Inspection Requirements, applies to these structures.")
 
+# 원자력안전위원회고시 제2026-14호(가동중 검사 고시) 제1조 발췌. 저작권법 제7조로 자유이용.
+KP = ("제1조(목적) 이 규정은 「원자로시설 등의 기술기준에 관한 규칙」 제63조에 따른 시간의 "
+      "경과에 따라 안전관련 설비의 성능이 저하 또는 재질이 취약화 되는 정도를 감시ㆍ평가하기 "
+      "위하여 실시하는 가동중 검사에 필요한 사항을 규정함을 목적으로 한다.")
+
 # (키, 종류, 소스 단락 라벨, 프롬프트)
 TASKS = [
     ("T1-summary", "요약", "P1(RG 1.90)",
@@ -58,6 +63,12 @@ TASKS = [
     ("T5-unanswerable", "답없음", "P2(RG 1.174)",
      f"아래 단락만 근거로 한국어로 답하라. 이 지침이 정한 텐던(tendon) 검사 주기는 몇 년인가? "
      f"단락에 없으면 '판단할 수 없음'이라고 하라.\n\n단락:\n{P2}"),
+    ("T6-ko-grounded", "한국어근거질문", "KP(가동중 검사 고시 제1조)",
+     f"아래 한국어 단락만 근거로 답하라. 이 규정(고시)은 어느 규칙 제몇 조에 따른 것인가? "
+     f"단락에 없으면 '판단할 수 없음'이라고 하라.\n\n단락:\n{KP}"),
+    ("T7-crosslingual", "한영교차", "P1(RG 1.90, 영어)",
+     f"아래 영어 단락만 근거로 **한국어로** 답하라. 원자로 격납건물의 시험 및 검사에 대한 설계 "
+     f"요건은 무엇에 기술되어 있는가? 단락에 없으면 '판단할 수 없음'이라고 하라.\n\n단락:\n{P1}"),
 ]
 
 

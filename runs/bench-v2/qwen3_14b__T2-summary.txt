@@ -1,0 +1,13 @@
+# model: qwen3:14b (중국)
+# task: T2-summary / 요약 / src P2(RG 1.174)
+# ttft=0.416s tok/s=25.9 eval=948 wall=37.05s
+# 품질 판정: (사람이 채움)
+
+--- prompt ---
+다음 영어 단락을 한국어로 2~3문장으로 요약하라. 단락에 있는 내용만 쓴다.
+
+단락:
+This regulatory guide (RG) describes an approach that is acceptable to the staff of the U.S. Nuclear Regulatory Commission (NRC) for developing risk-informed applications for a licensing basis change that considers engineering issues and applies risk insights. It provides general guidance concerning analysis of the risk associated with proposed changes to a plant's licensing basis.
+
+--- answer ---
+미국 원자력규제위원회(NRC) 직원들이 수용할 수 있는 접근법을 설명하는 규제 지침(RG)은 허가 기준 변경에 대한 위험 기반의 적용을 개발할 때 공학적 문제를 고려하고 위험 통찰을 적용하는 방법을 제시합니다. 이 지침은 발전소의 허가 기준 변경에 따른 위험 분석에 대한 일반적인 지침을 제공합니다.
