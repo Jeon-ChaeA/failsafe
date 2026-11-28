@@ -1,0 +1,371 @@
+[
+  {
+    "en": "containment",
+    "ko": "격납건물",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "격납건물"
+    },
+    "common_mistranslation": "봉쇄, 억제, 방사능 차단벽, 보조 구조물",
+    "note": "bench-v2 T1 오역. 한국 문서는 '격납건물' 사용('격납구조물'은 본문에 없음)"
+  },
+  {
+    "en": "inservice inspection (ISI)",
+    "ko": "가동중 검사",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::001",
+      "section": "(머리말)",
+      "표기": "가동중 검사"
+    },
+    "common_mistranslation": "관중 검사, 서비스 검사, 시공 후 점검, 운전 중 점검",
+    "note": "bench-v2 T1 오역. 고시 제목이 '가동중 검사'"
+  },
+  {
+    "en": "plant",
+    "ko": "발전소",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "발전소"
+    },
+    "common_mistranslation": "식물",
+    "note": "bench-v2 T2 오역(plant→식물). 원자력 맥락에서는 발전소"
+  },
+  {
+    "en": "grouted tendon",
+    "ko": "그라우트 텐돈",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "텐돈"
+    },
+    "common_mistranslation": "그라우트된 힘줄, 주입 건",
+    "note": "'텐돈'은 고시 표기(표준 표기는 '텐던'). '그라우트'는 한국 문서에 없음"
+  },
+  {
+    "en": "prestressed concrete",
+    "ko": "프리스트레스트 콘크리트",
+    "source": "출처 없음",
+    "common_mistranslation": "사전 응력 콘크리트, 예응력 콘크리트",
+    "note": "한국 문서에 표기 없음"
+  },
+  {
+    "en": "tendon",
+    "ko": "텐던",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "텐돈"
+    },
+    "common_mistranslation": "힘줄, 건(腱)",
+    "note": "고시 본문은 '텐돈'으로 표기(표준 표기는 '텐던')"
+  },
+  {
+    "en": "reactor facility",
+    "ko": "원자로시설",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::001",
+      "section": "(머리말)",
+      "표기": "원자로시설"
+    },
+    "common_mistranslation": "원자로 설비",
+    "note": "규칙·고시 전반"
+  },
+  {
+    "en": "reactor",
+    "ko": "원자로",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::001",
+      "section": "(머리말)",
+      "표기": "원자로"
+    },
+    "common_mistranslation": "반응기",
+    "note": "bench-v2 T7에서 '반응기 격납건물' 오역"
+  },
+  {
+    "en": "nuclear",
+    "ko": "원자력",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::001",
+      "section": "(머리말)",
+      "표기": "원자력"
+    },
+    "common_mistranslation": "핵",
+    "note": null
+  },
+  {
+    "en": "safety class",
+    "ko": "안전등급",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::003",
+      "section": "제2조(적용범위)",
+      "표기": "안전등급"
+    },
+    "common_mistranslation": "안전 클래스",
+    "note": null
+  },
+  {
+    "en": "technical standards",
+    "ko": "기술기준",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::002",
+      "section": "제1조(목적)",
+      "표기": "기술기준"
+    },
+    "common_mistranslation": "기술 표준",
+    "note": "규칙 제목"
+  },
+  {
+    "en": "regulatory guide (RG)",
+    "ko": "규제지침",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "규제지침"
+    },
+    "common_mistranslation": "규제 가이드, 규정 안내서",
+    "note": "고시 제6조가 RG 1.90을 '규제지침'으로 인용"
+  },
+  {
+    "en": "apply mutatis mutandis",
+    "ko": "준용",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "준용"
+    },
+    "common_mistranslation": "적용, 인용",
+    "note": "법령에서 '다른 규정을 맞게 적용'"
+  },
+  {
+    "en": "reactor coolant",
+    "ko": "원자로냉각재",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "원자로냉각재"
+    },
+    "common_mistranslation": "원자로 쿨런트",
+    "note": null
+  },
+  {
+    "en": "pressurizer",
+    "ko": "가압기",
+    "source": {
+      "doc_id": "kr-nssc-rule-37",
+      "chunk_id": "kr-nssc-rule-37::p6::021",
+      "section": "제20조(계측 및 제어장치)",
+      "표기": "가압기"
+    },
+    "common_mistranslation": "가압장치, 프레셔라이저",
+    "note": null
+  },
+  {
+    "en": "integrity",
+    "ko": "건전성",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "건전성"
+    },
+    "common_mistranslation": "완전성, 무결성",
+    "note": null
+  },
+  {
+    "en": "weld",
+    "ko": "용접",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "용접"
+    },
+    "common_mistranslation": "웰드",
+    "note": null
+  },
+  {
+    "en": "nondestructive examination (NDE)",
+    "ko": "비파괴검사",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "비파괴검사"
+    },
+    "common_mistranslation": "비파괴 시험(NDT)",
+    "note": null
+  },
+  {
+    "en": "quality assurance (QA)",
+    "ko": "품질보증",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p4::012",
+      "section": "제11조(비파괴검사 기량검증)",
+      "표기": "품질보증"
+    },
+    "common_mistranslation": "품질 관리, 퀄리티 보증",
+    "note": "RG 1.28 주제"
+  },
+  {
+    "en": "design criteria",
+    "ko": "설계기준",
+    "source": {
+      "doc_id": "kr-nssc-rule-37",
+      "chunk_id": "kr-nssc-rule-37::p1::003",
+      "section": "제2조(정의)",
+      "표기": "설계기준"
+    },
+    "common_mistranslation": "디자인 기준",
+    "note": null
+  },
+  {
+    "en": "monitoring",
+    "ko": "감시",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::002",
+      "section": "제1조(목적)",
+      "표기": "감시"
+    },
+    "common_mistranslation": "모니터링, 관찰",
+    "note": null
+  },
+  {
+    "en": "piping",
+    "ko": "배관",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "배관"
+    },
+    "common_mistranslation": "파이핑, 파이프 공사",
+    "note": null
+  },
+  {
+    "en": "valve",
+    "ko": "밸브",
+    "source": {
+      "doc_id": "kr-nssc-rule-37",
+      "chunk_id": "kr-nssc-rule-37::p1::003",
+      "section": "제2조(정의)",
+      "표기": "밸브"
+    },
+    "common_mistranslation": "판",
+    "note": null
+  },
+  {
+    "en": "pressure vessel",
+    "ko": "압력용기",
+    "source": {
+      "doc_id": "kr-nssc-rule-37",
+      "chunk_id": "kr-nssc-rule-37::p1::003",
+      "section": "제2조(정의)",
+      "표기": "압력용기"
+    },
+    "common_mistranslation": "압력 탱크",
+    "note": null
+  },
+  {
+    "en": "degradation",
+    "ko": "열화",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p5::013",
+      "section": "제12조(자격)",
+      "표기": "열화"
+    },
+    "common_mistranslation": "성능 저하, 분해",
+    "note": "'재질이 취약화'와 함께 쓰임"
+  },
+  {
+    "en": "leakage",
+    "ko": "누설",
+    "source": {
+      "doc_id": "kr-nssc-rule-37",
+      "chunk_id": "kr-nssc-rule-37::p6::022",
+      "section": "제21조(원자로냉각재압력경계)",
+      "표기": "누설"
+    },
+    "common_mistranslation": "유출, 새어나감",
+    "note": null
+  },
+  {
+    "en": "test",
+    "ko": "시험",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::004",
+      "section": "제3조(용어의 정의)",
+      "표기": "시험"
+    },
+    "common_mistranslation": "테스트",
+    "note": null
+  },
+  {
+    "en": "inspection interval",
+    "ko": "검사주기",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "검사주기"
+    },
+    "common_mistranslation": "검사 간격",
+    "note": null
+  },
+  {
+    "en": "surface examination",
+    "ko": "표면검사",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "표면검사"
+    },
+    "common_mistranslation": "서피스 검사",
+    "note": null
+  },
+  {
+    "en": "volumetric examination",
+    "ko": "체적검사",
+    "source": {
+      "doc_id": "kr-nssc-notice-2026-14",
+      "chunk_id": "kr-nssc-notice-2026-14::p1::007",
+      "section": "제6조(검사기준)",
+      "표기": "체적검사"
+    },
+    "common_mistranslation": "부피 검사",
+    "note": null
+  },
+  {
+    "en": "probabilistic risk assessment (PRA)",
+    "ko": "확률론적 위험성 평가",
+    "source": "출처 없음",
+    "common_mistranslation": "확률 위험 평가, 통계적 위험 분석",
+    "note": "한국 문서에 표기 없음. 국내 규제는 '확률론적안전성평가(PSA)'를 쓰기도 함(별도 확인)"
+  },
+  {
+    "en": "licensing basis",
+    "ko": "운영허가기준",
+    "source": "출처 없음",
+    "common_mistranslation": "면허 기준, 라이선스 기반",
+    "note": "한국 문서에 표기 없음. NRC 고유 개념"
+  }
+]
