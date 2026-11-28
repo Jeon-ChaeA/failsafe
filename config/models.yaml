@@ -1,0 +1,18 @@
+# 모델 설정 한 곳 (D-010). active 한 줄로 주력/대체/국산 기준을 고른다.
+# 4주차 교체 훈련(킬 스위치 드릴)의 기반이다: 여기 한 줄만 바꿔 모델을 갈아 끼운다.
+#
+# 실행 경로는 로컬 Ollama만 쓴다 (D-005). host는 localhost만 허용되고,
+# 그 밖의 주소면 failsafe/llm.py가 에러를 낸다.
+
+host: http://localhost:11434
+
+active: primary        # primary | alt | domestic 중 하나
+
+llm:
+  primary:  { model: gemma3:12b,     origin: 미국 }               # 주력
+  alt:      { model: qwen3:14b,      origin: 중국, think: false } # 대체 1, 생각 끔 (D-010)
+  domestic: { model: exaone3.5:7.8b, origin: 한국 }               # 국산 기준
+
+# 검색용 모델 (failsafe/retrieve.py). 임베딩은 로컬 Ollama, 리랭커는 로컬 파이썬.
+embedding: { model: bge-m3,                  via: ollama } # 한영 교차 임베딩
+reranker:  { model: BAAI/bge-reranker-v2-m3, via: local }  # Ollama에 없어 파이썬으로 (plan.md)
