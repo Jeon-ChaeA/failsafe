@@ -16,15 +16,16 @@
 
 ## 2주차: 로컬 스택 세팅과 측정 (11/30 ~ 12/6)
 
-- [ ] 로컬 스택 세팅(Ollama, 임베딩, 벡터DB) — Ollama와 모델 2개 준비. 임베딩(bge-m3)·벡터DB(Qdrant) 남음
-- [x] 모델 등록부 → [models/registry.json](../models/registry.json) ([register_models.py](../scripts/register_models.py), [models/README.md](../models/README.md)). qwen3:14b 미설치로 해시 null
-- [x] 문서 받기 → [get_docs.py](../scripts/get_docs.py), [data/sources.json](../data/sources.json). NRC 5건 텍스트층 확인, law.go.kr 2건은 JS 셸이라 브라우저 필요. 상호 인용·Appendix B 인용은 [sources.md](../research/sources.md)에서 확인
-- [ ] 모델 3개(Qwen3 14B·Gemma 3 12B·EXAONE 3.5 7.8B) 측정 → [research/models.md](../research/models.md), [runs/bench-v1/](../runs/bench-v1/) ([bench_models.py](../scripts/bench_models.py)). 2/3 완료(Gemma·EXAONE), qwen3:14b 미설치로 남음
+- [x] 로컬 스택 세팅(Ollama, 임베딩, 벡터DB) — Ollama·모델 3개 준비 완료. 임베딩(bge-m3)·벡터DB(Qdrant)는 3주차 검색 구현 때 세운다
+- [x] 모델 등록부 → [models/registry.json](../models/registry.json) ([register_models.py](../scripts/register_models.py), [models/README.md](../models/README.md)). 세 모델 모두 해시·크기 채움
+- [x] 문서 받기 → [get_docs.py](../scripts/get_docs.py), [data/sources.json](../data/sources.json). NRC 5건·법령 2건 텍스트층 확인(법령은 브라우저로 PDF 수신). 상호 인용·Appendix B·고시 인용은 [sources.md](../research/sources.md)에서 확인
+- [x] 모델 측정 → [research/models.md](../research/models.md), [runs/bench-v2/](../runs/bench-v2/) ([bench_models.py](../scripts/bench_models.py)). Qwen 생각 켬/끔·Gemma·EXAONE 7과제, 사람 판정 [grading.md](../runs/bench-v2/grading.md). 주력 잠정 Gemma 3 12B([D-010](decision-log.md))
 
 ## 3주차: 시험 업무 최소 구현 (12/7 ~ 12/13)
 
 - [ ] 조항 단위 분할, 검색, 답마다 근거 인용, "판단할 수 없음"
 - [ ] 평가 질문셋 (규칙을 만든 질문셋과 처음 보는 질문셋을 따로) → `eval/`
+- [ ] 원자력 용어 사전(1차, bench-v2 오류 용어부터: 격납구조물·가동중검사·plant→발전소)
 
 ## 4주차: 모델 교체와 국가별 비교 (12/14 ~ 12/20)
 
