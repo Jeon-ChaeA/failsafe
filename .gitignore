@@ -1,6 +1,7 @@
 # 문서 원본, 모델 파일 (data-policy.md)
 data/raw/
 data/chunks.jsonl
+data/chunks*.jsonl
 models/*
 !models/registry.json
 !models/README.md
