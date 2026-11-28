@@ -77,9 +77,12 @@ def installed():
     return {line.split()[0] for line in out.splitlines()[1:] if line.strip()}
 
 
-def generate(model, prompt):
-    body = json.dumps({"model": model, "prompt": prompt, "stream": False,
-                       "options": {"temperature": 0}}).encode()
+def generate(model, prompt, think=None):
+    payload = {"model": model, "prompt": prompt, "stream": False,
+               "options": {"temperature": 0}}
+    if think is not None:
+        payload["think"] = think  # 생각 모드 끄기/켜기 (qwen3 등)
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(f"{HOST}/api/generate", data=body,
                                  headers={"Content-Type": "application/json"})
     t0 = time.time()
