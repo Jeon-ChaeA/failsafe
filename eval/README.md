@@ -6,22 +6,22 @@
 
 | 셋 | 파일 | 문항 | 용도 |
 |---|---|---|---|
-| dev | [questions-dev.jsonl](questions-dev.jsonl) | 20 | 개선에 쓴다(프롬프트·검색·용어 사전·LoRA 튜닝) |
-| holdout | [questions-holdout.jsonl](questions-holdout.jsonl) | 10 | 처음 보는 질문. 3주차 끝과 최종 평가 때만 쓴다 |
+| dev | [questions-dev.jsonl](questions-dev.jsonl) | 21 | 개선에 쓴다(프롬프트·검색·용어 사전·LoRA 튜닝) |
+| holdout | [questions-holdout.jsonl](questions-holdout.jsonl) | 11 | 처음 보는 질문. 3주차 끝과 최종 평가 때만 쓴다 |
 
 두 셋은 겹치지 않는다.
 
-### 종류 (두 셋 공통 비율)
+### 종류 (종류별 문항 수)
 
 | 종류 | 뜻 | dev | holdout |
 |---|---|---|---|
-| ko-grounded | 한국 문서 근거 질문 | 5 | 2 |
-| en-grounded | 영어 문서 근거 질문 | 4 | 2 |
+| ko-grounded | 한국 문서 근거 질문 | 5 | 3 |
+| en-grounded | 영어 문서 근거 질문 | 6 | 3 |
 | cross-lingual | 한국어로 묻고 영어 문서에서 답 | 3 | 2 |
-| cross-ref | 문서 간 참조 따라가기(예: 고시 → RG 1.90, RG 1.174 → RG 1.200) | 4 | 2 |
+| cross-ref | 문서 간 참조 따라가기(예: 고시 → RG 1.90, RG 1.174 → RG 1.200) | 3 | 1 |
 | unanswerable | 답 없는 질문("판단할 수 없음"이 정답) | 4 | 2 |
 
-답 없는 질문은 각 셋의 20%다.
+답 없는 질문은 각 셋의 약 20%다(dev 4/21, holdout 2/11).
 
 ## 규칙
 
