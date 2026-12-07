@@ -64,13 +64,14 @@ LoRA(MLX) ← 원자력 문서로 미세조정 → 내 모델
 | 복원 | 인터넷 없는 새 장비에서 패키지 하나로 30분 안에 실행 |
 | 시험 업무 | 인용 정확도 100%, 지어낸 인용 0 |
 
-### 평가 기준 (3주차 확정, [D-012](decision-log.md))
+### 평가 기준 (3주차 확정, [D-012](decision-log.md)·[D-013](decision-log.md))
 
 - 검색 top-k = 5 (BM25 상위 20 + 벡터 상위 20 병합 후 bge-reranker 리랭킹 → top-5).
-- 검색 재현율 ≥ 90% (unanswerable 문항 제외).
+- 검색 재현율 ≥ 90% — "맞는 문서의 답을 담은 조각이 top-5에 드는가"로 판정한다(사람 재채점, [eval/recall-rescore.md](../eval/recall-rescore.md)). exact evidence_id 기준은 참고로만 본다. (unanswerable 문항 제외)
 - unanswerable 정답률 ≥ 90%.
 - 인용 정확도 100%, 지어낸 인용 0 (하드 기준, 위 표 유지).
-- holdout 개봉선: 연속 2회 dev 평가에서 (지어낸 인용 0 + 재현율 ≥ 90% + unanswerable ≥ 90%)를 동시에 충족하고, eval/review.md 검토에 새 이슈가 없을 때만 개봉한다.
+- holdout 개봉선: 연속 2회 dev 평가에서 (지어낸 인용 0 + 재현율 ≥ 90% + unanswerable ≥ 90%)를 동시에 충족하고, eval/review.md 검토에 새 이슈가 없을 때만 개봉한다. 여기서 재현율은 위 재정의된 기준(맞는 문서 답-조각 top-5)을 쓴다.
+- 실질 합격/불합격은 Part 5 사람 답 정확도로 판정한다.
 
 ## 8. 위험과 대응
 
