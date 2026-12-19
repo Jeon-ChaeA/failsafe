@@ -19,3 +19,6 @@ logs/
 
 # 브라우저 도구 산출물
 .playwright-mcp/
+
+# orca 프레임워크가 CLAUDE.md 미러로 자동 생성 (레포 제외)
+AGENTS.md
