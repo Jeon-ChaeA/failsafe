@@ -49,7 +49,7 @@ def active_model(cfg: dict) -> dict:
 
 
 def generate(prompt: str, system: str = None, cfg: dict = None,
-             model_key: str = None, timeout: int = 600) -> str:
+             model_key: str = None, timeout: int = 600, json_output: bool = False) -> str:
     """로컬 Ollama로 생성한다. model_key를 주면 그 모델, 아니면 active.
 
     온도 0(재현 가능), think는 모델 설정에 있을 때만 전달(qwen 생각 끔 등)."""
@@ -59,6 +59,8 @@ def generate(prompt: str, system: str = None, cfg: dict = None,
 
     payload = {"model": m["model"], "prompt": prompt, "stream": False,
                "options": {"temperature": 0}}
+    if json_output:
+        payload["format"] = "json"
     if system:
         payload["system"] = system
     if "think" in m:

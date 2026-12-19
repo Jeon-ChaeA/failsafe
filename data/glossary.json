@@ -367,5 +367,19 @@
     "source": "출처 없음",
     "common_mistranslation": "면허 기준, 라이선스 기반",
     "note": "한국 문서에 표기 없음. NRC 고유 개념"
+  },
+  {
+    "en": "plant-specific",
+    "ko": "발전소별",
+    "source": "출처 없음",
+    "common_mistranslation": "식물별",
+    "note": "plant(발전소)의 복합어. dev-v1에서 단일어 매핑을 넣어도 복합어 오역이 재발해 보완한다."
+  },
+  {
+    "en": "risk-informed",
+    "ko": "리스크 정보 활용",
+    "source": "출처 없음",
+    "common_mistranslation": null,
+    "note": "NRC 문서의 접근법을 나타내는 용어. 국내 규정의 공식 표기로 확정한 것은 아니다."
   }
 ]
